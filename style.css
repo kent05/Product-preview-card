@@ -1,0 +1,119 @@
+*, *::before, a::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  font-family: 'Montserrat', serif;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+  font-size: .875rem;
+  background-color: hsl(30, 38%, 92%);
+  margin: 1rem;
+  display: grid;
+  place-content: center;
+  row-gap: 1rem;
+  line-height: 1.6;
+  /*height: 100vh;*/
+  -webkit-font-smoothing: antialiased;
+}
+
+.main-container {
+  width: 23.4375rem;
+  border-radius: .5rem;
+  overflow: hidden;
+  background-color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: column;
+  /*display: grid;*/
+}
+
+.product-img-container img {
+  max-width: 100%;
+}
+
+.product-content-area {
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.price-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.product-category {
+  letter-spacing: 0.31rem;
+  text-transform: uppercase;
+  font-size: 0.822rem;
+}
+
+.product-main-title {
+  color: hsl(212, 21%, 14%);
+  font-family: 'Fraunces', serif;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.current-price {
+  font-size: 2rem;
+  font-family: 'Fraunces', serif;
+  color: hsl(158, 36%, 37%);
+}
+
+.previous-price {
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+
+.cart-submit {
+  font-size: 0.925rem;
+  padding: 0.75em 1em;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(158, 36%, 37%);
+  font-weight: 600;
+  border: none;
+  border-radius: .5rem;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.cart-submit::before {
+  content: "";
+  background-image: url('./images/icon-cart.svg');
+  width: 14px;
+  height: 16px;
+}
+
+.cart-submit:hover {
+  background-color: hsl(158, 36%, 25%);
+}
+
+@media screen and (min-width: 48rem) {
+  .main-container {
+    width: 600px;
+   /* display: flex;*/
+    display: grid;
+    /*align-items: center;*/
+    /*flex-direction: row;*/
+    /*justify-content: center;*/
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .product-content-area {
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+  /*.product-img-container {
+ 
+  }*/
+}
